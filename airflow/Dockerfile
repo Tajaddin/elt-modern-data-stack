@@ -1,6 +1,6 @@
 # Airflow 3.3 image with the extractor installed in Airflow's environment and dbt in its own
 # virtualenv (Cosmos runs it by path), so the two dependency trees never fight.
-FROM apache/airflow:3.3.2-python3.12
+FROM apache/airflow:3.4.0-python3.12
 
 USER root
 RUN apt-get update && apt-get install -y --no-install-recommends git \
